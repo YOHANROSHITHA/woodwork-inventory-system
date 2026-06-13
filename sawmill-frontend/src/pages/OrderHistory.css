@@ -1,0 +1,41 @@
+.orders-list { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.order-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.order-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.order-date {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.order-table { margin-top: 0.75rem; }
+
+.qty-badge {
+  display: inline-block;
+  background: rgba(200,118,42,0.12);
+  color: var(--primary-light);
+  border: 1px solid rgba(200,118,42,0.3);
+  padding: 0.2rem 0.75rem;
+  border-radius: 50px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}

@@ -1,0 +1,85 @@
+.admin-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.stats-grid { margin-bottom: 1.5rem; }
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1.2rem 1.5rem;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+.stat-value.success { color: var(--success); }
+.stat-value.danger  { color: var(--danger); }
+
+/* Form Card */
+.form-card { margin-bottom: 1.5rem; }
+
+.form-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+.form-card-header h3 { font-size: 1rem; font-weight: 700; }
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+  margin-top: 0.5rem;
+}
+
+/* Table */
+.table-card { padding: 0; overflow: hidden; }
+
+.wood-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.wood-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.qty-big {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+.qty-big.zero { color: var(--danger); }
+
+.action-btns {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.row-inactive { opacity: 0.5; }
+
+@media (max-width: 600px) {
+  .admin-header { flex-direction: column; }
+}
